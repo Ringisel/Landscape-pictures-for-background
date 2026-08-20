@@ -1,11 +1,12 @@
-# Background-pictures
-从Windows聚焦上截屏的风景图片。Landscape picture taken from Windows Spotlight.
+# Landscape pictures for background
 
-- 图片来自“Windows聚焦”的桌面和锁屏背景图片，大小为1920×1080，图片名来自“Windows 聚焦”。
-- 由于图片数量太大，我无法把图片放在一个文件夹内，且放在压缩文件里也有400MB。
+## Source
+图片来自“Windows聚焦”的桌面和锁屏背景图片，大小为1920×1080，图片名来自“Windows 聚焦”。
 
+These pictures are from the desktop and lock screen background images of "Windows Spotlight", with a size of 1920×1080. Picture names are also from "Windows Spotlight".
 
-    
+## Usage
 
-- These pictures are from the desktop and lock screen background images of "Windows Spotlight", with a size of 1920×1080. The name of the pictures is also from "Windows Spotlight".
-- I'm unable to put the pictures inside a single folder due to the large number of pictures. And evven if I were to compress them into a file, it would still be 400MB.
+可作为操作系统的背景图片，亦可使用循环播放。
+
+They can be the background picture of your operating system. Also try loop playback.
